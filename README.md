@@ -1,20 +1,24 @@
-🎄 Advent of Code 2026 🎅
+# 🎄 Advent of Code 2026 🎅
 
 <p align="center">
-<img src="https://img.shields.io/badge/Advent_of_Code-2026-red?style=for-the-badge&logo=adventofcode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Advent_of_Code-2026-red?style=for-the-badge&logo=adventofcode&logoColor=white" />
 </p>
 
 <p align="center">
-<i>✨</i>
+  <i>✨</i>
 </p>
 
-🎁 Bienvenue !
+---
 
-Mon dépôt dédié à l'Advent of Code 2026 !
+## 🎁 Bienvenue !
 
-Ce dépôt contient mes solutions aux défis de Advent of Code 2026.
+Mon dépôt dédié à l'**Advent of Code 2026** !
 
-<h2 align="center">❄️ Progression</h2>
+Ce dépôt contient mes solutions aux défis de l'Advent of Code 2026.
+
+---
+
+## ❄️ Progression
 
 <div align="center">
 
@@ -49,3 +53,5 @@ Ce dépôt contient mes solutions aux défis de Advent of Code 2026.
 **Total : 0 / 50 ⭐**
 
 </div>
+
+---
