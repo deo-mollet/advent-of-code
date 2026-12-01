@@ -1,28 +1,24 @@
-# 🎄 Advent of Code 2026 🎅
+🎄 Advent of Code 2026 🎅
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Advent_of_Code-2026-red?style=for-the-badge&logo=adventofcode&logoColor=white" />
+<img src="https://img.shields.io/badge/Advent_of_Code-2026-red?style=for-the-badge&logo=adventofcode&logoColor=white" />
 </p>
 
 <p align="center">
-  <i>25 days of coding, puzzles and Christmas magic! ✨</i>
+<i>✨</i>
 </p>
 
----
+🎁 Bienvenue !
 
-## 🎁 Welcome!
+Mon dépôt dédié à l'Advent of Code 2026 !
 
-Welcome to my **Advent of Code 2026** repository!
+Ce dépôt contient mes solutions aux défis de Advent of Code 2026.
 
-Every December, Santa needs a little help preparing for Christmas. 🎅
+<h2 align="center">❄️ Progression</h2>
 
-This repository contains my solutions to the daily programming challenges of [Advent of Code 2026](https://adventofcode.com/2026).
+<div align="center">
 
-From December 1st to December 25th, I'll be solving puzzles, exploring algorithms and collecting stars along the way!
-
-## ❄️ Progress
-
-| Day | ⭐ Part 1 | ⭐ Part 2 |
+| Jour | ⭐ Partie 1 | ⭐ Partie 2 |
 |:---:|:---:|:---:|
 | 🎁 01 | ⬜ | ⬜ |
 | 🎁 02 | ⬜ | ⬜ |
@@ -50,21 +46,6 @@ From December 1st to December 25th, I'll be solving puzzles, exploring algorithm
 | 🎁 24 | ⬜ | ⬜ |
 | 🎁 25 | ⬜ | ⬜ |
 
-**Total: 0 / 50 ⭐**
+**Total : 0 / 50 ⭐**
 
-## 🦌 Repository Structure
-
-```text
-advent-of-code-2026/
-│
-├── day01/
-│   ├── input.txt
-│   └── solution
-│
-├── day02/
-│   ├── input.txt
-│   └── solution
-│
-├── ...
-│
-└── README.md
+</div>
