@@ -1,45 +1,60 @@
-🎄 Advent of Code 2026 🎅
+# 🎄 Advent of Code 2026 🎅
 
-!Christmas !Status
+<p align="center">
+  <img src="https://img.shields.io/badge/Advent_of_Code-2026-red?style=for-the-badge&logo=adventofcode&logoColor=white" />
+</p>
 
-🎁 25 jours de défis, de puzzles et de magie de Noël !
+<p align="center">
+  <i>25 days of coding, puzzles and Christmas magic! ✨</i>
+</p>
 
-Bienvenue dans mon repository dédié à Advent of Code 2026 !
+---
 
-Chaque jour de décembre, le Père Noël nous réserve un nouveau défi de programmation. Mon objectif : résoudre les énigmes quotidiennes, améliorer mes compétences en programmation et, surtout, aider le Père Noël à préparer Noël ! 🎅
+## 🎁 Welcome!
 
-❄️ Calendrier de l'Avent
-Jour	Partie 1 ⭐	Partie 2 ⭐
-🎁 Day 01	⬜	⬜
-🎁 Day 02	⬜	⬜
-🎁 Day 03	⬜	⬜
-🎁 Day 04	⬜	⬜
-🎁 Day 05	⬜	⬜
-🎁 Day 06	⬜	⬜
-🎁 Day 07	⬜	⬜
-🎁 Day 08	⬜	⬜
-🎁 Day 09	⬜	⬜
-🎁 Day 10	⬜	⬜
-🎁 Day 11	⬜	⬜
-🎁 Day 12	⬜	⬜
-🎁 Day 13	⬜	⬜
-🎁 Day 14	⬜	⬜
-🎁 Day 15	⬜	⬜
-🎁 Day 16	⬜	⬜
-🎁 Day 17	⬜	⬜
-🎁 Day 18	⬜	⬜
-🎁 Day 19	⬜	⬜
-🎁 Day 20	⬜	⬜
-🎁 Day 21	⬜	⬜
-🎁 Day 22	⬜	⬜
-🎁 Day 23	⬜	⬜
-🎁 Day 24	⬜	⬜
-🎁 Day 25	⬜	⬜
+Welcome to my **Advent of Code 2026** repository!
 
-Chaque étoile représente une énigme résolue ! ⭐
+Every December, Santa needs a little help preparing for Christmas. 🎅
 
-🛷 Organisation du projet
-text
+This repository contains my solutions to the daily programming challenges of [Advent of Code 2026](https://adventofcode.com/2026).
+
+From December 1st to December 25th, I'll be solving puzzles, exploring algorithms and collecting stars along the way!
+
+## ❄️ Progress
+
+| Day | ⭐ Part 1 | ⭐ Part 2 |
+|:---:|:---:|:---:|
+| 🎁 01 | ⬜ | ⬜ |
+| 🎁 02 | ⬜ | ⬜ |
+| 🎁 03 | ⬜ | ⬜ |
+| 🎁 04 | ⬜ | ⬜ |
+| 🎁 05 | ⬜ | ⬜ |
+| 🎁 06 | ⬜ | ⬜ |
+| 🎁 07 | ⬜ | ⬜ |
+| 🎁 08 | ⬜ | ⬜ |
+| 🎁 09 | ⬜ | ⬜ |
+| 🎁 10 | ⬜ | ⬜ |
+| 🎁 11 | ⬜ | ⬜ |
+| 🎁 12 | ⬜ | ⬜ |
+| 🎁 13 | ⬜ | ⬜ |
+| 🎁 14 | ⬜ | ⬜ |
+| 🎁 15 | ⬜ | ⬜ |
+| 🎁 16 | ⬜ | ⬜ |
+| 🎁 17 | ⬜ | ⬜ |
+| 🎁 18 | ⬜ | ⬜ |
+| 🎁 19 | ⬜ | ⬜ |
+| 🎁 20 | ⬜ | ⬜ |
+| 🎁 21 | ⬜ | ⬜ |
+| 🎁 22 | ⬜ | ⬜ |
+| 🎁 23 | ⬜ | ⬜ |
+| 🎁 24 | ⬜ | ⬜ |
+| 🎁 25 | ⬜ | ⬜ |
+
+**Total: 0 / 50 ⭐**
+
+## 🦌 Repository Structure
+
+```text
 advent-of-code-2026/
 │
 ├── day01/
@@ -53,23 +68,3 @@ advent-of-code-2026/
 ├── ...
 │
 └── README.md
-
-🎯 Objectifs
-🎄 Résoudre les 25 défis de l'Advent of Code.
-⭐ Obtenir les 50 étoiles.
-🧠 Découvrir de nouvelles approches et algorithmes.
-💻 Améliorer mes compétences en programmation.
-🎅 Répandre un peu de magie de Noël !
-🎅 À propos d'Advent of Code
-
-Advent of Code est un calendrier de l'Avent rempli de petits défis de programmation créés par Eric Wastl.
-
-Un nouveau puzzle est publié chaque jour du 1er au 25 décembre.
-
-🎄 Joyeux Noël !
-
-Que les bugs soient rares, que les étoiles soient nombreuses et que le Père Noël puisse faire sa tournée à temps !
-
-Merry Coding Christmas! 🎅✨
-
-Made with ❤️, ☕ and a little Christmas magic.
