@@ -6,5 +6,5 @@ public static class Input
     public static string Get(int jour) =>
         File.ReadAllText(Path.Combine(Racine(), $"Jour {jour}", "input.txt"));
 
-    private static string Racine([CallerFilePath] string ici = "") => Path.GetDirectoryName(ici)!;
+    public static string Racine([CallerFilePath] string ici = "") => Path.GetDirectoryName(ici)!;
 }
