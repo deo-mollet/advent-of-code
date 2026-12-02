@@ -1,0 +1,13 @@
+# Nombre d'étoiles par jour : 0, 1 ou 2
+Jour 1 : 2
+Jour 2 : 0
+Jour 3 : 0
+Jour 4 : 0
+Jour 5 : 0
+Jour 6 : 0
+Jour 7 : 0
+Jour 8 : 0
+Jour 9 : 0
+Jour 10 : 0
+Jour 11 : 0
+Jour 12 : 0
