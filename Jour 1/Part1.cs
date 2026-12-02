@@ -6,7 +6,16 @@ public static class Part1
     {
         string input = Input.Get(1);
         List<string> lines = input.Split('\n', StringSplitOptions.RemoveEmptyEntries).ToList();
+        
+        var top3 = lines.CountBy(x => Int32.Parse(x))
+            .OrderBy(p => p.Value)
+            .Take(3)
+            .ToList();
+            
 
-        return 0;
+        long produit = top3.Aggregate(1L, (acc, x) => acc * x.Key);
+        
+        return produit;
     }
 }
+
