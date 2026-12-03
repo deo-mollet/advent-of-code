@@ -1,6 +1,6 @@
 # Nombre d'étoiles par jour : 0, 1 ou 2
 Jour 1 : 2
-Jour 2 : 0
+Jour 2 : 2
 Jour 3 : 0
 Jour 4 : 0
 Jour 5 : 0

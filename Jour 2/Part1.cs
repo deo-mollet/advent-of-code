@@ -9,32 +9,22 @@ public static class Part1
         string input = Input.Get(2);
         List<string> lines = input.Split('\n', StringSplitOptions.RemoveEmptyEntries).ToList();
 
-        int total = 0;
         string ordre = "roygbv";
-        int indexlettreActuel = 0;
-        foreach (char line in lines[0])
+        int index = 0;
+        int total = 0;
+
+        foreach (char c in lines[0])
         {
-            foreach (char lettre in ordre.Skip(indexlettreActuel))
+            int cible = ordre.IndexOf(c);
+            if (cible == index)
             {
-                if (lettre == line)
-                {
-                    total += 6;
-                    indexlettreActuel++;
-                    continue;
-                }
-                else
-                {
-                    total++;
-                    indexlettreActuel++;
-                }
-                
+                total += 6;
             }
-            
+
+            total += (cible - index + ordre.Length) % ordre.Length;
+            index = cible;
         }
-        
-        
-        
-        
+
         return total;
     }
 }
