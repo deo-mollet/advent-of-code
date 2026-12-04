@@ -5,8 +5,41 @@ public static class Part1
     public static object Solve()
     {
         string input = Input.Get(4);
-        List<string> lines = input.Split('\n', StringSplitOptions.RemoveEmptyEntries).ToList();
+        List<string> lines = input
+            .Split('\n', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
+            .ToList();
 
-        return 0;
+        int total = 0;
+        foreach (string line in lines)
+        {
+            for (int p = 1; p <= line.Length; p++)
+            {
+                char[] colonnes = new char[p];
+                Array.Fill(colonnes, '?');
+
+                bool valide = true;
+                for (int i = 0; i < line.Length; i++)
+                {
+                    char c = line[i];
+                    if (c == '?') continue;
+
+                    int r = i % p;
+                    if (colonnes[r] == '?')
+                        colonnes[r] = c;
+                    else if (colonnes[r] != c)
+                    {
+                        valide = false;
+                        break;
+                    }
+                }
+
+                if (valide)
+                {
+                    total += p;
+                    break;
+                }
+            }
+        }
+        return total;
     }
 }
