@@ -11,8 +11,7 @@ public static class Part1
     {
         string input = Input.Get(5);
         List<string> lines = input.Split(' ', StringSplitOptions.RemoveEmptyEntries).ToList();
-
-        // 1. Convertir chaque texte de bouton en une vraie fonction C#
+        
         List<Func<long, long>> boutons = new List<Func<long, long>>();
 
         foreach (string line in lines)

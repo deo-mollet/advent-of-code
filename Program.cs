@@ -1,5 +1,5 @@
 // ▶ dans Rider : change JOUR ici, puis lance. (En terminal : dotnet run -- <jour> <partie> marche toujours.)
-const int JOUR = 4;
+const int JOUR = 5;
 
 int day = args.Length > 0 ? int.Parse(args[0]) : JOUR;
 int[] parts = args.Length > 1 ? [int.Parse(args[1])] : [1, 2];
