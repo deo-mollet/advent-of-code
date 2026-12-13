@@ -5,13 +5,19 @@ using System.Text.RegularExpressions;
 
 namespace Jour5;
 
+/// <summary>
+/// Jour 5, partie 2. Mêmes boutons que la partie 1, mais nombre d'appuis illimité :
+/// c'est l'écran de 4 chiffres qui borne la recherche.
+/// </summary>
 public static class Part2
 {
+    /// <returns>La somme de toutes les valeurs atteignables, 0 compris.</returns>
     public static object Solve()
     {
         string input = Input.Get(5);
         List<string> lines = input.Split(' ', StringSplitOptions.RemoveEmptyEntries).ToList();
         
+        // Chaque bouton devient une fonction : valeur affichée -> nouvelle valeur.
         List<Func<long, long>> boutons = new List<Func<long, long>>();
 
         foreach (string line in lines)
@@ -51,6 +57,11 @@ public static class Part2
         return resultatsUniques.Sum();
     }
 
+    /// <summary>
+    /// Parcours en largeur (BFS) depuis <paramref name="depart"/> : applique chaque bouton à chaque valeur
+    /// atteinte, tant que le résultat tient sur 4 chiffres. Se termine car il y a peu de valeurs possibles.
+    /// </summary>
+    /// <returns>Toutes les valeurs atteintes, départ compris.</returns>
     static HashSet<long> TrouverToutesPossibilites(long depart, List<Func<long, long>> boutons)
     {
         HashSet<long> dejaVus = new HashSet<long> { depart };

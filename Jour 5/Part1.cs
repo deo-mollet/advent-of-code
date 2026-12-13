@@ -5,13 +5,21 @@ using System.Text.RegularExpressions;
 
 namespace Jour5;
 
+/// <summary>
+/// Jour 5, partie 1. L'entrée est une liste de boutons de calculatrice séparés par des espaces :
+/// [n] ajoute les chiffres de n à droite, [*n] multiplie, [/n] divise, [a->b] remplace les chiffres a par b,
+/// [oct] réécrit le nombre en base 8, [bksp] efface le dernier chiffre.
+/// L'écran part de 0 ; on cherche toutes les valeurs atteignables en 3 appuis au plus.
+/// </summary>
 public static class Part1
 {
+    /// <returns>La somme de toutes les valeurs atteignables, 0 compris.</returns>
     public static object Solve()
     {
         string input = Input.Get(5);
         List<string> lines = input.Split(' ', StringSplitOptions.RemoveEmptyEntries).ToList();
         
+        // Chaque bouton devient une fonction : valeur affichée -> nouvelle valeur.
         List<Func<long, long>> boutons = new List<Func<long, long>>();
 
         foreach (string line in lines)
@@ -52,6 +60,11 @@ public static class Part1
         return resultatsUniques.Sum();
     }
 
+    /// <summary>
+    /// Parcours en largeur (BFS) depuis <paramref name="depart"/> : applique chaque bouton à chaque valeur
+    /// atteinte, sans dépasser <paramref name="maxAppuis"/> appuis.
+    /// </summary>
+    /// <returns>Toutes les valeurs atteintes, départ compris.</returns>
     static HashSet<long> TrouverToutesPossibilites(long depart, List<Func<long, long>> boutons, int maxAppuis)
     {
         HashSet<long> dejaVus = new HashSet<long> { depart };

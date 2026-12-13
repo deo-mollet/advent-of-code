@@ -1,8 +1,14 @@
 
 namespace Jour3;
 
+/// <summary>
+/// Jour 3, partie 2. Même grille, mais les carrés peuvent être tournés dans n'importe quel sens.
+/// Pour chaque paire de '#', on tourne le vecteur qui les relie de 90° pour trouver les deux autres coins.
+/// Complexité : O(n²) sur le nombre de '#'.
+/// </summary>
 public static class Part2
 {
+    /// <returns>Le nombre de carrés différents trouvés.</returns>
     public static object Solve()
     {
         string input = Input.Get(3);
@@ -15,6 +21,7 @@ public static class Part2
         int total = 0;
         int y = 0;
 
+        // Un même carré est trouvé à partir de plusieurs de ses côtés : on ne le compte qu'une fois.
         HashSet<string> carres = new();
 
         foreach (string ligne in lines)
@@ -40,6 +47,8 @@ public static class Part2
 
                                 if (dx != 0 || dy != 0)
                                 {
+                                    // Vecteur (dx, dy) tourné de 90° : (-dy, dx). Les deux autres coins sont
+                                    // (x, y) et (distancex, distancey) décalés de ce vecteur.
                                     int x3 = x - dy;
                                     int y3 = y + dx;
 
@@ -62,6 +71,7 @@ public static class Part2
                                                 (x4, y4)
                                             };
 
+                                            // Clé du carré : ses 4 coins triés, la même quel que soit le côté de départ.
                                             string key = string.Join(";",
                                                 coins.OrderBy(p => p.Y)
                                                      .ThenBy(p => p.X)

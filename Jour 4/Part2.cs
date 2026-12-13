@@ -1,7 +1,12 @@
 namespace Jour4;
 
+/// <summary>
+/// Jour 4, partie 2. Même recherche de la plus petite période que la partie 1,
+/// mais sur toutes les lignes mises bout à bout.
+/// </summary>
 public static class Part2
 {
+    /// <returns>La plus petite période du texte complet.</returns>
     public static object Solve()
     {
         string input = Input.Get(4);
@@ -9,6 +14,7 @@ public static class Part2
             .Split('\n', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries)
             .ToList();
 
+        // Une seule « ligne » : toutes les lignes concaténées.
         List<string> nouvelleListe = [string.Concat(lines)];
         
         int total = 0;

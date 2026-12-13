@@ -1,7 +1,12 @@
 namespace Jour3;
 
+/// <summary>
+/// Jour 3, partie 1. Une grille de '#'. On compte les carrés alignés sur la grille
+/// dont les 4 coins sont des '#'.
+/// </summary>
 public static class Part1
 {
+    /// <returns>Le nombre de carrés trouvés.</returns>
     public static object Solve()
     {
         string input = Input.Get(3);
@@ -18,6 +23,8 @@ public static class Part1
             {
                 if (caseMap == '#')
                 {
+                    // (x, y) est le coin haut gauche. Chaque '#' plus loin sur la même ligne donne un côté
+                    // de longueur distance : on vérifie les deux coins du bas.
                     int distance = 1;
 
                     foreach (char car in ligne.Skip(x + 1))
@@ -32,6 +39,7 @@ public static class Part1
                                     total++;
                                 }
                             }
+                            // Le carré sort de la grille par le bas : il n'existe pas.
                             catch (ArgumentOutOfRangeException)
                             {
                                 
